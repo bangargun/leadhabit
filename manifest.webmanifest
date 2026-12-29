@@ -1,0 +1,1 @@
+{"name":"LeadHabit","short_name":"LeadHabit","description":"Habit buat hari yang berat juga.","start_url":"/leadhabit/","display":"standalone","background_color":"#d3efec","theme_color":"#d3efec","lang":"en","scope":"/leadhabit/","icons":[{"src":"pwa-192x192.png","sizes":"192x192","type":"image/png"},{"src":"pwa-512x512.png","sizes":"512x512","type":"image/png"}]}
